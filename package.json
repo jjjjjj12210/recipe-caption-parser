@@ -1,0 +1,51 @@
+{
+  "name": "recipe-caption-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript parser that turns messy Instagram Reel, TikTok, and blog recipe captions into scaled, deduplicated, aisle-grouped grocery lists.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "recipe",
+    "recipe-parser",
+    "ingredient-parser",
+    "grocery-list",
+    "shopping-list",
+    "instagram-reels",
+    "tiktok",
+    "cooking",
+    "aisle-classifier",
+    "zero-dependency"
+  ],
+  "author": {
+    "name": "apri.",
+    "url": "https://getapri.app"
+  },
+  "license": "MIT",
+  "homepage": "https://getapri.app/tools/recipe-to-grocery-list",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jjjjjj12210/recipe-caption-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jjjjjj12210/recipe-caption-parser/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
